@@ -1,4 +1,4 @@
- import streamlit as st
+import streamlit as st
 import pandas as pd
 import joblib
 
@@ -147,7 +147,7 @@ with st.expander("📝 Informasi Profil & Pengajuan Pinjaman Debitur", expanded=
                 "E1", "E2", "E3", "E4", "E5",
                 "F1", "F2", "F3", "F4", "F5"
             ],
-            index=12  # Default: C3
+            index=12
         )
 
 # =========================
@@ -155,7 +155,6 @@ with st.expander("📝 Informasi Profil & Pengajuan Pinjaman Debitur", expanded=
 # =========================
 if st.button("🚀 Prediksi Status Pelunasan", type="primary", use_container_width=True):
 
-    # Susun input ke dalam DataFrame sesuai urutan kolom training
     input_data = pd.DataFrame([{
         "annual_income": annual_income,
         "debt_to_income_ratio": debt_to_income_ratio,
