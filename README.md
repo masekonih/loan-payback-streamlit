@@ -5,6 +5,19 @@ Aplikasi web interaktif berbasis **Streamlit** untuk memprediksi peluang pelunas
 - **Live App:** `[https://masekonih-loan-payback.streamlit.app](https://masekonih-loan-payback.streamlit.app)`
 - **Repository:** `[https://github.com/masekonih/loan-payback-streamlit](https://github.com/masekonih/loan-payback-streamlit)`
 
+## Ringkasan Pemodelan
+
+- **Konteks Proyek:** *Final Project* Kelompok 5 (DSRINA) — Data Science Bootcamp Batch 66 Digital Skola
+- **Target:** Peluang pelunasan pinjaman (*loan payback* vs *default*)
+- **Pipeline & Model:** `StandardScaler` + `OneHotEncoder` + `DecisionTreeClassifier` (`loan_payback_model.joblib`)
+- **Pendekatan:** Prediksi biner disertai probabilitas `prob_paid_back` dan `prob_default` untuk *screening* awal kredit
+
+## Isi Repositori
+
+- `app.py` — Antarmuka Streamlit untuk pengisian profil finansial/demografi debitur dan ringkasan hasil prediksi.
+- `loan_payback_model.joblib` — Artefak pipeline model pelunasan pinjaman.
+- `requirements.txt` — Daftar dependensi paket Python (`streamlit>=1.38.0`, `pandas>=2.2.0`, `numpy>=1.26.0`, `scikit-learn==1.6.1`, `joblib>=1.4.0`).
+
 ## 1. Tujuan, Cara Menjalankan & Versi Library
 
 ### Tujuan
